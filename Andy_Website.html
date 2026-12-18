@@ -3,25 +3,37 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Andy | ICT &amp; Software Development</title>
     <style>
+        * {
+            box-sizing: border-box;
+        }
+
         body {
             margin: 0;
+            color: #1f2937;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
         }
 
         header {
             display: flex;
             align-items: center;
             justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 16px;
             padding: 16px 24px;
+            background: #f3f6fa;
         }
 
         header h2 {
             margin: 0;
+            color: #174a75;
         }
 
         .nav {
             display: flex;
+            flex-wrap: wrap;
             gap: 20px;
         }
 
@@ -30,14 +42,52 @@
             text-decoration: none;
         }
 
-        .nav a:hover {
+        .nav a:hover,
+        .nav a:focus {
             text-decoration: underline;
+        }
+
+        main {
+            width: min(900px, 100%);
+            margin: 0 auto;
+            padding: 24px;
+        }
+
+        section {
+            padding: 32px 0;
+            scroll-margin-top: 16px;
+        }
+
+        section + section {
+            border-top: 1px solid #dce3ea;
+        }
+
+        h1,
+        h2 {
+            color: #174a75;
+            line-height: 1.25;
+        }
+
+        @media (max-width: 520px) {
+            header {
+                justify-content: center;
+                text-align: center;
+            }
+
+            .nav {
+                justify-content: center;
+                gap: 12px 18px;
+            }
+
+            main {
+                padding: 16px 20px;
+            }
         }
     </style>
 </head>
 <body>
     <header>
-        <h2>heading</h2>
+        <h2>Andy</h2>
         <nav class="nav" aria-label="Main navigation">
             <a href="#home">Home</a>
             <a href="#about">About us</a>
@@ -45,5 +95,41 @@
             <a href="#contact">Contact</a>
         </nav>
     </header>
+    <main>
+        <section id="home">
+            <h1>Learning, building, and growing in software development</h1>
+            <p>
+                Welcome! I’m studying ICT and following my interest in software development.
+                I enjoy learning how technology can solve everyday problems and turning ideas
+                into useful, easy-to-use digital experiences.
+            </p>
+        </section>
+
+        <section id="about">
+            <h2>About me</h2>
+            <p>
+                My ICT studies are helping me build a strong foundation in computing and
+                problem-solving. I’m continuing to grow as a developer through practice,
+                curiosity, and hands-on projects, one step at a time.
+            </p>
+        </section>
+
+        <section id="services">
+            <h2>What I’m working toward</h2>
+            <p>
+                I’m developing skills in creating websites and software, writing and improving
+                code, and finding practical ways to use technology. I’m always open to learning
+                new tools and taking on projects that help me grow.
+            </p>
+        </section>
+
+        <section id="contact">
+            <h2>Get in touch</h2>
+            <p>
+                Have a software idea, a learning opportunity, or a project to discuss?
+                I’d be glad to connect and hear about it.
+            </p>
+        </section>
+    </main>
 </body>
 </html>
